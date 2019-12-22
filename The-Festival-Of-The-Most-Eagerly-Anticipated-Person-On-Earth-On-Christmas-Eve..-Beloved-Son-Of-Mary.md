@@ -4,7 +4,7 @@
 # **December 25, the day of Jesus**
 
 It’s Christmas Day, the second day that is observed each year on December 25. There was a mistake. Home people usually have vivid, colored lights and a Christmas tree decorated their homes. Festivities are being prepared and many people are also singing in advance for the occasion for weeks.
-In a variety of ways, Christmas is celebrated. There was a mistake. Some of the Christians begin Christmas Day with a midnight Mass. Christians also celebrate Christmas with presentation and reception of cards. It reminds them of Jesus ‘ gift, which ends his life on earth.
+In a variety of ways, Christmas is celebrated. There was a mistake. Some of the Christians begin **[Happy Christmas Day](https://www.brightways.info/the-festival-of-the-most-eagerly-anticipated-person-on-earth-on-christmas-eve-beloved-son-of-mary/)** with a midnight Mass. Christians also celebrate Christmas with presentation and reception of cards. It reminds them of Jesus ‘ gift, which ends his life on earth.
 
 # **Mary …the mother of Jesus**
 
@@ -15,7 +15,7 @@ On the 25th December is the day known as the Christmas Day. The death and resurr
 
 # **WHO’S Hippolytus of Rome?**
 
-It is probable that Hippolytus of Rome, writing very early in the third century, was the earliest sources citing 25 December as Jesus ‘ date of birth based on the assumption that the conception of Jesus took place at the equinox of the spring which he set on 25 March, and added nine months, festivals on that date…
+It is probable that Hippolytus of Rome, writing very early in the third century, was the earliest sources citing **[25 December](https://www.brightways.info/)** as Jesus ‘ date of birth based on the assumption that the conception of Jesus took place at the equinox of the spring which he set on 25 March, and added nine months, festivals on that date…
 
 Santa Claus legend is to be found in a monk named St. Nicholas hundreds of years ago. It is thought that sometime around 280 A.D. Nicholas was born. In Patara, in contemporary Turkey near Myra. St. Nicholas became the subject of many stories, widely revered for his modesty and kindness.
 
