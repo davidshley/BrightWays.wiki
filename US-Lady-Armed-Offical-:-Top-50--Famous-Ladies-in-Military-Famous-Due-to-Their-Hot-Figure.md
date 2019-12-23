@@ -10,7 +10,7 @@ Deborah Sampson was one of the principal ladies to enroll while camouflaged as a
 # **Ladies in Army with Prettiest and Hot Look.**
 
 In 1917 Loretta Walsh turned into the principal lady to enroll as a lady. A 1948 law made ladies a perpetual piece of the military administrations. In 1976, the principal gathering of ladies were conceded into a U.S. military academy. Approximately 16% of the 2013 West Point class comprised of women.
-In 1990 and 1991, somewhere in the range of 40,000 American military ladies were sent during the Gulf War activities Desert Shield and Desert Storm; be that as it may, no ladies served in battle. An arrangement sanctioned in 1994 denied ladies from task to ground battle units underneath the detachment level.
+In 1990 and 1991, somewhere in the range of 40,000 **[American military ladies](https://www.brightways.info/us-lady-armed-official/)** were sent during the Gulf War activities Desert Shield and Desert Storm; be that as it may, no ladies served in battle. An arrangement sanctioned in 1994 denied ladies from task to ground battle units underneath the detachment level.
 
 
 # **Structure Of US ARMY. The U.S**. 
